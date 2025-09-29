@@ -1,0 +1,19 @@
+{
+    "name": "youke/factory-forge",
+    "description": "Un generateur de faux backen&frontent coherents avec les fonctions utiles (types & interface & appel API & form, etc)",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Youke\\FactoryForge\\": "src/",
+            "App\\":"src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "youkeofficial",
+            "email": "ykbass50@gmail.com"
+        }
+    ],
+    "require": {}
+}
